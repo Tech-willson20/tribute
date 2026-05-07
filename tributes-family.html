@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tributes from family members - Heartfelt words celebrating his life and legacy.">
+    <title>Tributes by Family - In Loving Memory</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="navbar">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-dove"></i> In Memory
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" id="hamburger">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="biography.html">Biography</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="tributes.html" id="tributesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tributes</a>
+                        <ul class="dropdown-menu" aria-labelledby="tributesDropdown">
+                            <li><a class="dropdown-item" href="tributes-family.html">By Family</a></li>
+                            <li><a class="dropdown-item" href="tributes-wife.html">By Wife</a></li>
+                            <li><a class="dropdown-item" href="tributes-children.html">By Children</a></li>
+                            <li><a class="dropdown-item" href="tributes-siblings.html">By Siblings</a></li>
+                            <li><a class="dropdown-item" href="tributes-willstechnology.html">By WillsTechnology</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="memories.html">Memories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Tributes from Family</h1>
+            <p class="page-subtitle">Heartfelt words from his loved ones</p>
+        </div>
+    </section>
+
+    <!-- Tributes Display -->
+    <section class="tributes-display">
+        <div class="container">
+            <div class="tributes-intro">
+                <p>Family was everything to him. These tributes from those who knew him best capture the profound impact he had on their lives.</p>
+            </div>
+
+            <div class="tributes-grid" id="tributesGrid">
+                <!-- Tributes dynamically loaded from script.js -->
+            </div>
+
+            <div class="back-to-tributes">
+                <a href="tributes.html" class="btn btn-primary">Back to All Tributes</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>In Memory</h4>
+                    <p>A tribute to a life lived with love, integrity, and purpose.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <p>
+                        <a href="index.html">Home</a><br>
+                        <a href="biography.html">Biography</a><br>
+                        <a href="tributes.html">All Tributes</a>
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>
+                        <a href="contact.html">Send a message</a><br>
+                        <a href="tributes.html">Add a tribute</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 In Loving Memory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Load family tributes
+        function loadFamilyTributes() {
+            const tributesGrid = document.getElementById('tributesGrid');
+            const familyTributes = tributes.filter(t => ['Michael Thompson', 'Margaret Thompson', 'Sarah Mitchell', 'Robert Thompson'].includes(t.name));
+            
+            familyTributes.forEach(tribute => {
+                const card = document.createElement('div');
+                card.className = 'tribute-card';
+                card.innerHTML = `
+                    <p class="tribute-author">${tribute.name}</p>
+                    <p class="tribute-relationship">${tribute.relationship}</p>
+                    <p class="tribute-text">${tribute.text}</p>
+                `;
+                tributesGrid.appendChild(card);
+            });
+        }
+
+        if (document.getElementById('tributesGrid')) {
+            loadFamilyTributes();
+        }
+    </script>
+</body>
+</html>

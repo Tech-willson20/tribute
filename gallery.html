@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Photo gallery - Cherished moments and memories through the years.">
+    <title>Photo Gallery - In Loving Memory</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="navbar">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-dove"></i> In Memory
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" id="hamburger">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="biography.html">Biography</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="tributes.html" id="tributesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tributes</a>
+                        <ul class="dropdown-menu" aria-labelledby="tributesDropdown">
+                            <li><a class="dropdown-item" href="tributes-family.html">By Family</a></li>
+                            <li><a class="dropdown-item" href="tributes-wife.html">By Wife</a></li>
+                            <li><a class="dropdown-item" href="tributes-children.html">By Children</a></li>
+                            <li><a class="dropdown-item" href="tributes-siblings.html">By Siblings</a></li>
+                            <li><a class="dropdown-item" href="tributes-willstechnology.html">By WillsTechnology</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="memories.html">Memories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Hero Section -->
+    <section class="page-hero py-5 text-center">
+        <div class="container">
+            <h1 class="page-title display-4 mb-3">Photo Gallery</h1>
+            <p class="page-subtitle lead">Cherished moments and memories through the years</p>
+        </div>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section class="gallery-section py-5">
+        <div class="container">
+            <div class="gallery-intro text-center mb-5">
+                <p class="lead">A visual journey through moments of joy, adventure, and love. These photographs capture the essence of a life well-lived, filled with family, nature, and cherished memories.</p>
+            </div>
+
+            <!-- Large Slideshow -->
+            <div class="slideshow-container mb-5">
+                <div class="slideshow-wrapper">
+                    <img class="slideshow-image" src="img/img1.jpeg" alt="Slideshow Image" id="slideshowImage">
+                    <div class="slideshow-caption" id="slideshowCaption">Cherished Memory</div>
+                    <a class="slideshow-prev" id="slideshowPrev">&#10094;</a>
+                    <a class="slideshow-next" id="slideshowNext">&#10095;</a>
+                    <div class="slideshow-dots" id="slideshowDots"></div>
+                </div>
+            </div>
+
+            <!-- Gallery Grid in 4 Columns -->
+            <div class="gallery-grid gallery-4col" id="galleryGrid">
+                <!-- Image 1 -->
+                <div class="gallery-item">
+                    <img src="img/img1.jpeg" alt="Memory 1" class="gallery-image">
+                    <div class="gallery-caption">Cherished Memory</div>
+                </div>
+                <!-- Image 2 -->
+                <div class="gallery-item">
+                    <img src="img/img2.jpeg" alt="Memory 2" class="gallery-image">
+                    <div class="gallery-caption">Family Moment</div>
+                </div>
+                <!-- Image 3 -->
+                <div class="gallery-item">
+                    <img src="img/img3.jpeg" alt="Memory 3" class="gallery-image">
+                    <div class="gallery-caption">Joyful Times</div>
+                </div>
+                <!-- Image 4 -->
+                <div class="gallery-item">
+                    <img src="img/img4.jpeg" alt="Memory 4" class="gallery-image">
+                    <div class="gallery-caption">Love & Laughter</div>
+                </div>
+                <!-- Image 5 -->
+                <div class="gallery-item">
+                    <img src="img/img5.jpeg" alt="Memory 5" class="gallery-image">
+                    <div class="gallery-caption">Forever Remembered</div>
+                </div>
+                <!-- Image 6 -->
+                <div class="gallery-item">
+                    <img src="img/img6.jpeg" alt="Memory 6" class="gallery-image">
+                    <div class="gallery-caption">Life Well-Lived</div>
+                </div>
+                <!-- Image 7 -->
+                <div class="gallery-item">
+                    <img src="img/img7.jpeg" alt="Memory 7" class="gallery-image">
+                    <div class="gallery-caption">Adventure & Joy</div>
+                </div>
+                <!-- Image 8 -->
+                <div class="gallery-item">
+                    <img src="img/img8.jpeg" alt="Memory 8" class="gallery-image">
+                    <div class="gallery-caption">Special Moments</div>
+                </div>
+                <!-- Image 9 -->
+                <div class="gallery-item">
+                    <img src="img/img9.jpeg" alt="Memory 9" class="gallery-image">
+                    <div class="gallery-caption">Legacy of Love</div>
+                </div>
+                <!-- Image 10 -->
+                <div class="gallery-item">
+                    <img src="img/elvis.jpeg" alt="Elvis" class="gallery-image">
+                    <div class="gallery-caption">In Loving Memory</div>
+                </div>
+            </div>
+
+            <!-- Lightbox Modal -->
+            <div class="lightbox" id="lightbox">
+                <span class="lightbox-close">&times;</span>
+                <img class="lightbox-image" src="" alt="">
+                <div class="lightbox-caption"></div>
+                <a class="lightbox-prev">&#10094;</a>
+                <a class="lightbox-next">&#10095;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload or Share Section -->
+    <section class="share-photos py-5 text-center bg-light">
+        <div class="container">
+            <h2 class="section-title mb-3">Share Your Memories</h2>
+            <p class="section-subtitle mb-4">Do you have photos or memories you'd like to share?</p>
+            <a href="contact.html" class="btn btn-primary btn-lg">Submit Photos</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-4 mb-3">
+                    <h5>In Memory</h5>
+                    <p class="small">A tribute to a life lived with love, integrity, and purpose.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Quick Links</h5>
+                    <p class="small">
+                        <a href="index.html" class="text-light text-decoration-none">Home</a><br>
+                        <a href="biography.html" class="text-light text-decoration-none">Biography</a><br>
+                        <a href="tributes.html" class="text-light text-decoration-none">Tributes</a>
+                    </p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Contact</h5>
+                    <p class="small">
+                        <a href="contact.html" class="text-light text-decoration-none">Send a message</a><br>
+                        <a href="tributes.html" class="text-light text-decoration-none">Add a tribute</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom text-center pt-3 border-top">
+                <p class="small">&copy; 2024 In Loving Memory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

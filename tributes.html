@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tributes and memories - Words from those who loved him.">
+    <title>Tributes & Memories - In Loving Memory</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="navbar">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-dove"></i> In Memory
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" id="hamburger">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="biography.html">Biography</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="tributes.html" id="tributesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tributes</a>
+                        <ul class="dropdown-menu" aria-labelledby="tributesDropdown">
+                            <li><a class="dropdown-item" href="tributes-family.html">By Family</a></li>
+                            <li><a class="dropdown-item" href="tributes-wife.html">By Wife</a></li>
+                            <li><a class="dropdown-item" href="tributes-children.html">By Children</a></li>
+                            <li><a class="dropdown-item" href="tributes-siblings.html">By Siblings</a></li>
+                            <li><a class="dropdown-item" href="tributes-willstechnology.html">By WillsTechnology</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="memories.html">Memories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Tributes Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Tributes & Memories</h1>
+            <p class="page-subtitle">Words from those who loved him</p>
+        </div>
+    </section>
+
+    <!-- Tributes Grid Section -->
+    <section class="tributes-display">
+        <div class="container">
+            <div class="tributes-intro">
+                <p>The following tributes are heartfelt expressions from family, friends, colleagues, and community members who were touched by his kindness, wisdom, and love. Each memory is a testament to the profound impact he had on those around him.</p>
+            </div>
+
+            <div class="tributes-grid" id="tributesGrid">
+                <!-- Tributes dynamically loaded from script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Themes Section -->
+    <section class="themes-section">
+        <div class="container">
+            <h2 class="section-title">Themes in His Life</h2>
+            <div class="themes-grid">
+                <div class="theme-card">
+                    <div class="theme-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Unconditional Love</h3>
+                    <p>Family was everything to him. His love for his wife, children, and grandchildren was unwavering and expressed through daily actions and genuine care.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Integrity & Honesty</h3>
+                    <p>He lived by his word and never compromised on his principles. His character was unshakeable, and he was a role model for ethical living.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Service to Others</h3>
+                    <p>Generosity and compassion defined his life. He believed that true wealth comes from giving your time and talents to help those in need.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-icon">
+                        <i class="fas fa-laugh"></i>
+                    </div>
+                    <h3>Joy & Humor</h3>
+                    <p>His warm humor and ability to find joy in simple moments brought laughter and light to everyone around him. He never took life too seriously.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Love of Nature</h3>
+                    <p>His deep connection to the natural world reflected his respect for creation and his desire to preserve it for future generations.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Mentorship & Wisdom</h3>
+                    <p>He generously shared his knowledge and experience, guiding others to become their best selves. His wisdom continues to inspire those he mentored.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tribute Form Section -->
+    <section class="tribute-form-section">
+        <div class="container">
+            <h2 class="section-title">Share Your Tribute</h2>
+            <p class="section-subtitle">We'd love to hear your memories and how he touched your life</p>
+            
+            <div class="form-container">
+                <form id="tributeForm" class="tribute-form">
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="relationship">Your Relationship *</label>
+                        <input type="text" id="relationship" name="relationship" placeholder="e.g., Son, Friend, Colleague" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address (optional)</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tribute">Your Tribute or Memory *</label>
+                        <textarea id="tribute" name="tribute" placeholder="Share a meaningful memory or heartfelt tribute..." rows="8" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Submit Tribute</button>
+                </form>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <h2 class="section-title">His Impact</h2>
+            <div class="impact-stats">
+                <div class="impact-card">
+                    <div class="impact-number">52</div>
+                    <div class="impact-label">Years of Life</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">26</div>
+                    <div class="impact-label">Years of Marriage</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">4</div>
+                    <div class="impact-label">Children</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">25</div>
+                    <div class="impact-label">Years Volunteering</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">30</div>
+                    <div class="impact-label">Years in Career</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">∞</div>
+                    <div class="impact-label">Lives He Touched</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>In Memory</h4>
+                    <p>A tribute to a life lived with love, integrity, and purpose.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <p>
+                        <a href="index.html">Home</a><br>
+                        <a href="biography.html">Biography</a><br>
+                        <a href="gallery.html">Gallery</a>
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>
+                        <a href="contact.html">Send a message</a><br>
+                        <a href="memories.html">Read Memories</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 In Loving Memory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

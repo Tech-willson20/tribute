@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact us - Get in touch to share memories, photos, or messages of support.">
+    <title>Contact Us - In Loving Memory</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="navbar">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-dove"></i> In Memory
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" id="hamburger">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="biography.html">Biography</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="tributes.html" id="tributesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tributes</a>
+                        <ul class="dropdown-menu" aria-labelledby="tributesDropdown">
+                            <li><a class="dropdown-item" href="tributes-family.html">By Family</a></li>
+                            <li><a class="dropdown-item" href="tributes-wife.html">By Wife</a></li>
+                            <li><a class="dropdown-item" href="tributes-children.html">By Children</a></li>
+                            <li><a class="dropdown-item" href="tributes-siblings.html">By Siblings</a></li>
+                            <li><a class="dropdown-item" href="tributes-willstechnology.html">By WillsTechnology</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="memories.html">Memories</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Get in Touch</h1>
+            <p class="page-subtitle">We'd love to hear from you. Share memories, photos, or messages of support.</p>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>
+                        <a href="mailto:contact@example.com">contact@example.com</a>
+                    </p>
+                    <p class="info-desc">Send us your messages and memories anytime</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>
+                        <a href="tel:+1234567890">(123) 456-7890</a>
+                    </p>
+                    <p class="info-desc">Call to speak with us directly</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Springfield, State 12345</p>
+                    <p class="info-desc">Visit us or find us on maps</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Hours</h3>
+                    <p>Available 24/7</p>
+                    <p class="info-desc">We're always here to listen</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-wrapper">
+                <div class="form-content">
+                    <h2 class="section-title">Send us a Message</h2>
+                    <p class="section-subtitle">Tell us what's on your heart</p>
+
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="cname">Your Name *</label>
+                            <input type="text" id="cname" name="name" placeholder="Full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cemail">Email Address *</label>
+                            <input type="email" id="cemail" name="email" placeholder="your.email@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cphone">Phone Number</label>
+                            <input type="tel" id="cphone" name="phone" placeholder="(123) 456-7890">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a topic</option>
+                                <option value="memory">Share a Memory</option>
+                                <option value="photo">Submit a Photo</option>
+                                <option value="tribute">Add a Tribute</option>
+                                <option value="story">Share a Story</option>
+                                <option value="question">Ask a Question</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cmessage">Message *</label>
+                            <textarea id="cmessage" name="message" placeholder="Your message here..." rows="8" required></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="subscribe" name="subscribe">
+                            <label for="subscribe">Yes, add me to your mailing list for updates</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div id="contactFormMessage" class="form-message"></div>
+                </div>
+
+                <div class="form-sidebar">
+                    <h3>Why We're Here</h3>
+                    <p>This site is a loving tribute to a remarkable life. We want to ensure that his memory and legacy continue to inspire and bring together those who were touched by his kindness and wisdom.</p>
+                    
+                    <h3 style="margin-top: 2rem;">How You Can Help</h3>
+                    <ul class="help-list">
+                        <li>
+                            <strong>Share Memories:</strong>
+                            <p>Tell us about moments that meant something to you</p>
+                        </li>
+                        <li>
+                            <strong>Upload Photos:</strong>
+                            <p>Send us photos from gatherings or special moments</p>
+                        </li>
+                        <li>
+                            <strong>Write Tributes:</strong>
+                            <p>Express how he influenced your life</p>
+                        </li>
+                        <li>
+                            <strong>Spread the Word:</strong>
+                            <p>Share this site with others who would want to remember him</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="social-section">
+        <div class="container">
+            <h2 class="section-title">Connect With Us</h2>
+            <p class="section-subtitle">Follow along as we share updates and memories</p>
+            
+            <div class="social-links-grid">
+                <a href="#" class="social-link" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="#" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="#" class="social-link" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                    <span>Twitter</span>
+                </a>
+                <a href="#" class="social-link" title="Email">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How can I submit a photo?</h3>
+                    <p>You can submit photos through our contact form by selecting "Submit a Photo" as the subject. Please include a brief description of when and where the photo was taken.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I add a tribute anonymously?</h3>
+                    <p>Yes, you can leave a tribute without providing your name or contact information. However, we encourage you to share your name so others can connect with your message.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How quickly will my submission appear on the site?</h3>
+                    <p>We review all submissions carefully before posting to maintain the dignity and respectfulness of this tribute. Most submissions appear within 24-48 hours.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Is there a memorial service?</h3>
+                    <p>For information about memorial services or gatherings, please contact us directly via email or phone. We'll be happy to share any upcoming commemorative events.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I share this site with friends and family?</h3>
+                    <p>Absolutely! We encourage you to share this tribute site with anyone who would want to remember and celebrate his life.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How is my information kept private?</h3>
+                    <p>We respect your privacy. Any personal information you provide is kept confidential and will only be used to process your submission or respond to your message.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>In Memory</h4>
+                    <p>A tribute to a life lived with love, integrity, and purpose.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <p>
+                        <a href="index.html">Home</a><br>
+                        <a href="biography.html">Biography</a><br>
+                        <a href="gallery.html">Gallery</a>
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Pages</h4>
+                    <p>
+                        <a href="tributes.html">Tributes</a><br>
+                        <a href="memories.html">Memories</a><br>
+                        <a href="contact.html">Contact</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 In Loving Memory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
